@@ -12,7 +12,7 @@ license=('GPL-2.0-or-later' 'MIT')
 depends=('okular' 'qt6-base' 'kcoreaddons')
 makedepends=('cmake' 'extra-cmake-modules' 'gcc' 'make' 'qt6-tools')
 source=("pdfium-linux-x64.tgz::https://github.com/bblanchon/pdfium-binaries/releases/download/chromium%2F$_pdfiumtag/pdfium-linux-x64.tgz")
-sha256sums=('d6b1e28950a0392590d79bbdbb7eb19686872b688f8a36f170acb19e41473113')
+sha256sums=('36c4e0662cd8189e43a67632dc39ed895ff80d68d51213058f17cc2d186845d3')
 
 prepare() {
   mkdir -p "$srcdir/pdfium"
