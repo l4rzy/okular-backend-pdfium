@@ -4,7 +4,7 @@ pkgver=0.1.0
 pkgrel=1
 # Latest PDFium binaries release when this PKGBUILD was updated; bump the tag
 # and checksum together when updating it.
-_pdfiumtag=8138
+_pdfiumtag=8193
 pkgdesc="PDFium backend plugin for Okular"
 arch=('x86_64')
 url="https://github.com/l4rzy/okular-backend-pdfium"
